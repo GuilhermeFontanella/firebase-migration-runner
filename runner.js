@@ -1,12 +1,5 @@
 const admin = require('firebase-admin');
 const path = require('path');
-
-/**
- * -> Vá no Console do Firebase: https://console.firebase.google.com/;
- * -> Configurações do projeto -> Contas de Serviço;
- * -> Clique em Gerar nova chave privada. Isso vai baixar um arquivo .json
- * -> Copie o conteúdo do json para firebaseAdminConfig.json
- */
 const serviceAccount = require('./firebaseAdminConfig.json');
 
 // Inicialização
